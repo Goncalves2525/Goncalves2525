@@ -1,18 +1,18 @@
-# Olá! 👋 Sou o Ricardo Gonçalves
+# Hello! 👋 I'm Ricardo Gonçalves
 
-## 🚀 Sobre Mim
+## 🚀 About Me
 
-Sou **Licenciado em Engenharia Informática** e atualmente trabalho como **SysAdmin**. Estou em transição de carreira para me tornar **DevOps Engineer**, focando em automação, infraestrutura como código e práticas de CI/CD.
+I have a **Degree in Computer Engineering** and currently work as a **SysAdmin**. I am transitioning careers to become a **DevOps Engineer**, focusing on automation, infrastructure as code, and CI/CD practices.
 
-## 🎯 Objetivos Atuais
+## 🎯 Current Goals
 
-- 🔄 Transição para DevOps Engineer
-- 📚 Aprendizagem contínua de tecnologias cloud-native
-- 🛠️ Desenvolvimento de projetos práticos em DevOps
+- 🔄 Transition to DevOps Engineer
+- 📚 Continuous learning of cloud-native technologies
+- 🛠️ Development of practical DevOps projects
 
-## 🛠️ Tecnologias & Ferramentas
+## 🛠️ Technologies & Tools
 
-### 🌱 A Aprender Ativamente
+### 🌱 Actively Learning
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -21,21 +21,21 @@ Sou **Licenciado em Engenharia Informática** e atualmente trabalho como **SysAd
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
-## 📂 Projetos
+## 📂 Projects
 
-### 🎓 Projetos Académicos
-Repositório com os projetos desenvolvidos durante a licenciatura em Engenharia Informática.
+### 🎓 Academic Projects
+Repository with projects developed during my Computer Engineering degree.
 
-🔗 [Ver Projetos Académicos](https://github.com/Goncalves2525/projetos-academicos)
+🔗 [View Academic Projects](https://github.com/Goncalves2525/projetos-academicos)
 
-### 🔧 Projetos DevOps
+### 🔧 DevOps Projects
 
-#### [Gestor QR](https://github.com/Goncalves2525/gestor-qr)
-Projeto focado em práticas DevOps e desenvolvimento de aplicações modernas.
+#### [QR Manager](https://github.com/Goncalves2525/gestor-qr)
+Project focused on DevOps practices and modern application development.
 
 ---
 
-## 📫 Contacto
+## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-gon%C3%A7alves-83643b21a/)
 
